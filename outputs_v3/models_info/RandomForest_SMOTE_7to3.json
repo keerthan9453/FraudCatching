@@ -1,0 +1,24 @@
+{
+  "model": "RandomForest",
+  "scenario": "SMOTE 7:3",
+  "best_params": {
+    "max_depth": null,
+    "max_features": 0.5,
+    "min_samples_leaf": 5
+  },
+  "val_threshold_best_f1": 0.8706491702741702,
+  "val_threshold_recall_ge_0.851": 0.710443095682436,
+  "feature_importances": {
+    "step": 0.3176,
+    "amount": 0.1477,
+    "oldbalanceOrg": 0.2038,
+    "newbalanceOrig": 0.0728,
+    "oldbalanceDest": 0.0411,
+    "newbalanceDest": 0.0828,
+    "type_CASH_IN": 0.0046,
+    "type_CASH_OUT": 0.0208,
+    "type_DEBIT": 0.0002,
+    "type_PAYMENT": 0.0216,
+    "type_TRANSFER": 0.0869
+  }
+}

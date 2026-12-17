@@ -1,0 +1,22 @@
+{
+  "model": "LogisticRegression",
+  "scenario": "Undersampling 7:3",
+  "best_params": {
+    "C": 1.0
+  },
+  "val_threshold_best_f1": 0.9607617149564306,
+  "val_threshold_recall_ge_0.851": 0.6043558307032002,
+  "coefficients": {
+    "step": 0.536,
+    "amount": -0.5145,
+    "oldbalanceOrg": 3.2044,
+    "newbalanceOrig": -2.1158,
+    "oldbalanceDest": -0.2132,
+    "newbalanceDest": -1.3235,
+    "type_CASH_IN": -0.5557,
+    "type_CASH_OUT": 1.7063,
+    "type_DEBIT": -0.1344,
+    "type_PAYMENT": -1.7729,
+    "type_TRANSFER": 0.9487
+  }
+}

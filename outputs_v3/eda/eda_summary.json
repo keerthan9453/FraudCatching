@@ -1,0 +1,40 @@
+{
+  "rows": 1048575,
+  "columns": [
+    "step",
+    "type",
+    "amount",
+    "nameOrig",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "nameDest",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "isFraud",
+    "isFlaggedFraud"
+  ],
+  "fraud": 1142,
+  "legit": 1047433,
+  "fraud_rate_pct": 0.10890971079798775,
+  "missing_values": {
+    "step": 0,
+    "type": 0,
+    "amount": 0,
+    "nameOrig": 0,
+    "oldbalanceOrg": 0,
+    "newbalanceOrig": 0,
+    "nameDest": 0,
+    "oldbalanceDest": 0,
+    "newbalanceDest": 0,
+    "isFraud": 0,
+    "isFlaggedFraud": 0
+  },
+  "duplicate_rows": 0,
+  "isFlaggedFraud_count": 0,
+  "unique_nameOrig": 1048317,
+  "unique_nameDest": 449635,
+  "step_range": [
+    1,
+    95
+  ]
+}
